@@ -1,5 +1,5 @@
 {
-  "ts_utc": "2026-12-01T12:46:11.571723+00:00",
+  "ts_utc": "2026-12-01T13:59:18.862160+00:00",
   "faults": [
     "WhatsApp bridge disconnected and self-repair FAILED.\n  bridge is up but has no WhatsApp session\n  tried: restarted the managed bridge\n  alerts are falling back to ntfy + email."
   ],
