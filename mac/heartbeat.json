@@ -1,11 +1,7 @@
 {
-  "ts_utc": "2026-12-02T09:12:42.927814+00:00",
-  "faults": [
-    "WhatsApp bridge disconnected and self-repair FAILED.\n  bridge is up but has no WhatsApp session\n  tried: restarted the managed bridge\n  alerts are falling back to ntfy + email."
-  ],
-  "fault_ids": [
-    "whatsapp.send_unavailable"
-  ],
+  "ts_utc": "2026-12-02T10:17:23.510449+00:00",
+  "faults": [],
+  "fault_ids": [],
   "plists": 20,
   "unloaded": 0,
   "quarantined": 0,
