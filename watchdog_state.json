@@ -1,12 +1,10 @@
 {
-  "heartbeat_age_h": 0.24,
-  "last_age_h": 5.38,
+  "heartbeat_age_h": 0.49,
+  "last_age_h": 4.97,
   "last_alert": {},
-  "last_digest": "2026-12-01",
-  "last_run": "2026-12-01T17:25:03.247166+01:00",
-  "last_seen_build": "2026-12-01T12:02:00+01:00",
+  "last_digest": "2026-12-02",
+  "last_run": "2026-12-02T15:00:27.021187+01:00",
+  "last_seen_build": "2026-12-02T10:02:00+01:00",
   "last_status": "ok",
-  "mac_fault_ids": [
-    "whatsapp.send_unavailable"
-  ]
+  "mac_fault_ids": []
 }
