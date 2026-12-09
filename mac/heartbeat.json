@@ -1,9 +1,13 @@
 {
-  "ts_utc": "2026-12-09T08:39:15.364576+00:00",
-  "faults": [],
-  "fault_ids": [],
+  "ts_utc": "2026-12-09T09:39:17.468389+00:00",
+  "faults": [
+    "Agents on disk but NOT loaded:\n  metatron-agent"
+  ],
+  "fault_ids": [
+    "launchd.unloaded:metatron-agent"
+  ],
   "plists": 20,
-  "unloaded": 0,
+  "unloaded": 1,
   "quarantined": 0,
   "disabled_on_purpose": [
     "com.koda.health",
