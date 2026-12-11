@@ -1,5 +1,5 @@
 {
-  "ts_utc": "2026-12-11T16:10:54.286996+00:00",
+  "ts_utc": "2026-12-11T17:47:46.940351+00:00",
   "faults": [
     "Agents on disk but NOT loaded:\n  metatron-agent"
   ],
