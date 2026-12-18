@@ -1,7 +1,11 @@
 {
-  "ts_utc": "2026-12-17T07:01:18.724254+00:00",
-  "faults": [],
-  "fault_ids": [],
+  "ts_utc": "2026-12-18T05:26:48.268644+00:00",
+  "faults": [
+    "price server not listening on :8765 (TimeoutError)"
+  ],
+  "fault_ids": [
+    "port.down:8765"
+  ],
   "plists": 20,
   "unloaded": 0,
   "quarantined": 0,
