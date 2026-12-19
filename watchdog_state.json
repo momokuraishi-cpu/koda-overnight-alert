@@ -1,9 +1,9 @@
 {
-  "heartbeat_age_h": 26.21,
-  "last_age_h": 57.82,
+  "heartbeat_age_h": 32.4,
+  "last_age_h": 64.01,
   "last_alert": {},
   "last_digest": "2026-12-19",
-  "last_run": "2026-12-19T08:39:20.694085+01:00",
+  "last_run": "2026-12-19T14:50:37.985452+01:00",
   "last_seen_build": "2026-12-16T22:50:00+01:00",
   "last_status": "ok",
   "mac_fault_ids": [
