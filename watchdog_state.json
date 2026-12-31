@@ -1,10 +1,10 @@
 {
-  "heartbeat_age_h": 57.63,
-  "last_age_h": 230.36,
+  "heartbeat_age_h": 64.72,
+  "last_age_h": 237.45,
   "last_alert": {},
-  "last_digest": "2026-12-30",
-  "last_run": "2026-12-31T02:12:49.360199+01:00",
+  "last_digest": "2026-12-31",
+  "last_run": "2026-12-31T09:18:17.367980+01:00",
   "last_seen_build": "2026-12-21T11:51:00+01:00",
-  "last_status": "ok",
+  "last_status": "fault",
   "mac_fault_ids": []
 }
